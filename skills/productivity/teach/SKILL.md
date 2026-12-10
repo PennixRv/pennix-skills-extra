@@ -10,6 +10,8 @@ Support a focused lesson or continued learning when the user's learning goal cal
 
 先依据已有目标开展简短讲授、练习和实际反馈，无需为对话教学先索取目录。用户需要持久课程时，确认或复用明确的学习目录，避免在工程根目录创建课程资产。以下 workspace、HTML 和记录格式适用于持久课程；对话模式保留同样的学习目标、检索练习和反馈方法，不要求文件。四份格式参考保留上游形态；中文内容用 `$pennix-chinese-tech-writing`，外部证据按适用原生检索入口取得。仅在学习目录保存授权资料，不自动写入思源、项目任务状态或用户全局规则。编辑前复读并保留用户改动；学习记录区分实际表现、用户自述和仅已讲授内容，不把已讲授当成已掌握。
 
+相关 Skill、外部检索或浏览器不可用时，遵守现有项目规则，以当前可信材料开展对话讲授、检索练习和逐题反馈，明确证据缺口；不伪造引用或自动安装工具。已授权的持久课程可先交 Markdown 或自包含 HTML，注明浏览器呈现与交互未验证。持久课程缺少学习目录或存在重要未决选择时，由主 Agent 使用宿主原生交互，节点回报主 Agent。入口可发现、文件已读取、实际采用教学方法和用户已掌握是不同证据，不相互替代。
+
 ## Teaching Workspace
 
 Use the explicitly chosen learning directory as the teaching workspace. Workspace paths (`./lessons/` and the rest) resolve from that directory; only the `*-FORMAT.md` links resolve from this skill's folder. Reuse existing learning files before creating new ones:

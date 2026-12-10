@@ -11,6 +11,8 @@ This is **explore** within the requested writing topic: collect possible materia
 
 先遵守分配角色：Trellis 团队协作（Trellis Teamwork）的团队成员（Trellis teammate）仅在指定只读包和报告位置收集材料；Paseo 并行协作（Paseo-based-parallelism）的委派 Agent（Paseo delegated-agent）可在已授权实施包内写作。两者都不直接询问用户；缺少材料、保存位置或范围外选择返回主 Agent 的既有报告入口，不创建问答通道。下文面向用户的访谈和路径询问仅适用于主 Agent。
 
+相关 Skill 不可用时，按现有项目规则，直接在当前交付位置保真整理已有素材；重要选择由主 Agent 使用宿主原生交互处理。编辑工具不可用时，先通过当前回复或节点指定报告交付候选文字，并说明尚未保存；持久写入仍为必需时只暂停该动作并回报主 Agent，不改用 shell 覆盖文件或安装组件。
+
 As fragments emerge from either side of the conversation, preserve them in the current authorized writing document. If the user wants conversational material only, collect it in the reply without creating a file.
 
 Reuse an already authorized task or writing location. Ask for a path only when persistent saving is requested and its target is still missing; remember it for the rest of the session. Return to shaping or the current task once the material is sufficient.

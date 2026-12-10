@@ -14,6 +14,8 @@ This command is _informed_ by the project's domain model and built on a shared d
 
 当前范围存在架构摩擦或需要改进候选时采用，不要求用户点名。本 Skill 负责发现候选与解释证据，不授权架构改造。检索按问题选择适用来源，跨组件或职责不清时使用 `$pennix-workflow-routing`；重要选择按 `$pennix-decision-grill`，项目任务、阶段接受与实施授权沿现有 Trellis 工作流。完成候选后返回当前决策或方案；具体模块接口比较可采用 `codebase-design`，不因此扩大扫描范围。
 
+相关 Skill 或 Trellis 不可用时，保留现有项目规则，用当前源码、正式接口名和已有检索工具形成候选；缺少设计词汇参考不妨碍说明耦合及改进理由。重要选择交主 Agent 的宿主原生交互，节点只回报主 Agent；先交 Markdown 建议，不自动安装依赖、生成规则或实施改造。
+
 ## Process
 
 ### 1. Explore

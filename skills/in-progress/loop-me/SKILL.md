@@ -6,6 +6,8 @@ argument-hint: "A workflow to design, or nothing to go find one"
 
 Use `$pennix-decision-grill` for consequential choices and produce a workflow specification in the current task or an explicitly chosen existing document location. If no persistent output is requested or authorized, form the specification in the conversation first. Reuse settled decisions and available facts. Writing the specification does not authorize automation, scheduling, deployment or a second task system; edits preserve user content and follow the native text interface. Return to the current request after the repeated process is sufficiently specified.
 
+决策入口不可用时，沿现有项目规则，先在对话或已授权文档中整理触发、输入输出、责任与失败处理；重要未决选择由主 Agent 使用宿主原生交互处理，节点只回报主 Agent。不安装替代组件，不因缺少问答入口而自行批准自动化。
+
 ## The loop lens
 
 A **loop** is a repeated activity within the user's requested scope. Use the lens to assess whether specifying it would help; do not interview the user's whole life or introduce unrelated automation candidates by default.

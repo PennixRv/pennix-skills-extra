@@ -5,6 +5,8 @@ description: "用户希望优化执行方法，或当前会话出现值得解释
 
 Use a **retrospective** when the requested improvement or evidenced execution friction benefits from reviewing how the work happened. You are suggesting improvements to the coding agent's **environment** to improve future runs. A single high-impact incident can justify this review; do not require repeated failures or add a retrospective to every closeout. Return the evidence and recommendations to the current task or request.
 
+依赖的 Skill 或历史会话入口不可用时，按现有项目规则，仅依据当前对话、已提供的脱敏片段及已授权文件复盘，注明缺少哪段历史会影响结论；不扫描私人会话或初始化检索设施。中文内容保持事实、条件和风险；重要选择由主 Agent 通过宿主原生交互处理，节点只回报主 Agent，不实施环境改动。
+
 ## Steps
 
 1. Use `$pennix-chinese-tech-writing` for Chinese technical content. Keep this review separate from implementing its recommendations; bug recurrence prevention remains the project's Trellis break-loop responsibility when applicable.

@@ -11,6 +11,8 @@ Design **deep modules**: a lot of behaviour behind a small interface, placed at 
 
 按实际变化分析模块和接口，复用项目现有术语及源码证据。方法比较由主会话有界完成；不强制子代理、Glossary 或 ADR。事实检索遵守 `$pennix-workflow-routing`，重要取舍交 `$pennix-decision-grill`；规划、实施授权和知识落点由现有项目/组件负责。术语用于说明设计，不替换正式 API、组件名或业务含义。
 
+上述 Pennix 入口不可用时，按现有项目规则，用宿主已提供的检索工具和当前源码比较接口，直接交付有依据的设计建议。重要未决选择由主 Agent 使用宿主原生交互处理，节点回报主 Agent；不因缺少 Skill 而安装工具、初始化项目或代替用户授权。
+
 ## Glossary
 
 Use these definitions to clarify the design while retaining the project's actual names and terminology. Confirm contextual meanings when different interpretations affect the interface or acceptance.

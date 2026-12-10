@@ -11,6 +11,8 @@ A prototype is **throwaway code that answers a question**. The question decides 
 
 先明确要消除的不确定性、成功信号、产物位置与保留/清理边界；当前源码或现有证据足以回答时直接查证。复用项目规则与 `$pennix-decision-grill` 处理重要选择，不因原型另建 tracker、临时分支或第二任务。原型只授权已选范围；后续真实实现、部署和发布仍沿项目合同。保留代码必须满足项目质量要求，不因“原型”免除必要验证。
 
+上述入口不可用时，沿现有项目规则，由主 Agent 通过宿主原生交互解决重要选择，节点只回报主 Agent。优先复用已有技术栈；无浏览器时可先验证状态或逻辑并交付可打开的产物，明确视觉与交互未验证，不用源码通过代替界面验收，也不自动安装浏览器或框架。
+
 ## Pick a branch
 
 Identify which question is being answered, using the user's prompt, the surrounding code, or by asking if the user is around:
