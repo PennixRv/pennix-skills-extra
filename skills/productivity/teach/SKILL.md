@@ -12,6 +12,8 @@ Support a focused lesson or continued learning when the user's learning goal cal
 
 相关 Skill、外部检索或浏览器不可用时，遵守现有项目规则，以当前可信材料开展对话讲授、检索练习和逐题反馈，明确证据缺口；不伪造引用或自动安装工具。已授权的持久课程可先交 Markdown 或自包含 HTML，注明浏览器呈现与交互未验证。持久课程缺少学习目录或存在重要未决选择时，由主 Agent 使用宿主原生交互，节点回报主 Agent。入口可发现、文件已读取、实际采用教学方法和用户已掌握是不同证据，不相互替代。
 
+引用阅读资料前，先读到它支持该教学论点的具体段落或章节，核对可打开的定位。不能核实的内容明确标为待查，或用已读取的可信材料替代，不为凑引用而联网。
+
 ## Teaching Workspace
 
 Use the explicitly chosen learning directory as the teaching workspace. Workspace paths (`./lessons/` and the rest) resolve from that directory; only the `*-FORMAT.md` links resolve from this skill's folder. Reuse existing learning files before creating new ones:

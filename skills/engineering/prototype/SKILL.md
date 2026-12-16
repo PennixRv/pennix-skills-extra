@@ -22,6 +22,8 @@ Identify which question is being answered, using the user's prompt, the surround
 
 The two branches produce different artifacts. Resolve consequential ambiguity through the native decision path; a local reversible format choice may follow the question and surrounding code, with its assumption stated.
 
+选定分支后，在改代码或生成界面前读完所选的 `LOGIC.md` 或 `UI.md`，再按其中的预览、隔离和交付条件执行。没有需要原型回答的问题时不创建原型。
+
 ## Rules that apply to both
 
 1. **Throwaway from day one, and clearly marked as such.** Locate the prototype code close to where it will actually be used (next to the module or page it's prototyping for) so context is obvious, but name it so a casual reader can see it's a prototype, not production. For throwaway UI routes, obey whatever routing convention the project already uses; don't invent a new top-level structure.

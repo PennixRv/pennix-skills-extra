@@ -1,6 +1,6 @@
 ---
 name: diagnosing-bugs
-description: Diagnosis loop for hard bugs and performance regressions. Use when the user says "diagnose"/"debug this", or reports something broken/throwing/failing/slow.
+description: Diagnose hard application or runtime bugs and performance regressions with a reproducible signal. For an ordinary failing CI build, start from CI evidence; for a Trellis workflow recurrence after a fix, use the project's break-loop route.
 ---
 
 # Diagnosing Bugs
@@ -20,6 +20,8 @@ When exploring the codebase, read `GLOSSARY.md` (if it exists) to get a clear me
 This skill has you show commands, outputs and captured artifacts. **Redact every secret first**: write `<REDACTED>` in its place. Build loops against env vars, so the credential stays in the environment rather than in what you show. Captured artifacts carry auth headers: quote only the lines that carry the signal.
 
 If the redacted output is not enough to diagnose the bug, say so and ask the user.
+
+采集前限制字段和范围。真实请求、响应或事件只留诊断所需且已脱敏的字段，再写入夹具、日志或回放材料；不要先保存含凭据的记录再指望输出时遮盖。未获准访问的环境，用已有的脱敏证据或合成夹具。
 
 ## Phase 1: Build a feedback loop
 
