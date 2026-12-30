@@ -24,7 +24,7 @@ Ask for a path only when persistent saving is requested and its target is missin
 ## The loop
 
 1. **Read the pile.** Read the input file in full. Form a sense of what's in it.
-2. **Establish the prerequisites.** Settle with the user what the reader knows walking in: the concepts that are **grounded** from the start. Everything else must be grounded by a block before a later block can lean on it. See [Grounding](#grounding).
+2. **Establish the prerequisites.** 直接复用已给出的读者、目的、已知概念及此前回答；只问会实质改变论证的未知前提，不重复确认。Everything else must be grounded by a block before a later block can lean on it. See [Grounding](#grounding).
 3. **Set the writing direction.** Reuse an already chosen angle. When the thesis is an important open choice, present a few grounded openings and let the user choose or supply their own direction. Do not force choices for routine formatting details.
 4. **Grow paragraph by paragraph.** After the opening lands, ask "given this opening, what does the reader need to hear next?" Pull material from the pile to answer. The next block may only lean on grounded concepts, and grounds new ones as it lands. Argue about the form the next block takes: a paragraph, a list, a table, a callout, a quote, a code block. Each format choice should be deliberate and defensible.
 5. **Deliver the draft in the chosen medium.** In a collaborative paragraph session, append agreed blocks to the authorized article file as they settle. For a requested complete draft, deliver it directly without introducing a paragraph-by-paragraph approval loop.
@@ -41,7 +41,7 @@ A concept gets grounded one of two ways:
 
 Keep a running list of what's grounded. When you ask "what does the reader need to hear next?", an ungrounded concept the next move needs is itself the answer: ground it first (here or in an earlier block) or you can't make the move. This is the gap-naming of [Pulling from the pile](#pulling-from-the-pile) one level up: there the pile is missing material; here the article is missing a foundation.
 
-The lever is what you make a prerequisite versus what you ground inside the article. Demand too much up front and you shut readers out; ground too much inside and the opening drowns in definitions. Settle it with the user when you establish prerequisites.
+The lever is what you make a prerequisite versus what you ground inside the article. Demand too much up front and you shut readers out; ground too much inside and the opening drowns in definitions. Reuse established reader prerequisites; ask only about consequential gaps that remain.
 
 ## Conversational feel
 

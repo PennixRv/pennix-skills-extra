@@ -2,6 +2,8 @@
 
 Optional format when HTML helps the requested architectural review. Choose the actual artifact path and use local CSS/SVG or already available rendering resources. Do not fetch CDNs or open applications automatically. Markdown/Mermaid in the task artifact remains sufficient when it communicates the findings.
 
+下列候选卡片和推荐区域仅用于有证据的候选。零候选时直接显示维持现状或证据不足、已核范围与限制；省略空卡片和虚构推荐，不为填满模板发明改造项。
+
 ## Scaffold
 
 ```html

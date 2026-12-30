@@ -35,7 +35,7 @@ The main session examines the chosen scope and records evidence of friction:
 - Where do tightly-coupled modules leak across their seams?
 - Which parts of the codebase are untested, or hard to test through their current interface?
 
-Apply the **deletion test** to anything you suspect is shallow: would deleting it concentrate complexity, or just move it? A "yes, concentrates" is the signal you want.
+对疑似浅模块做 **deletion test**，区分三种结果：删除后复杂度真正消失，说明可能是不必要的间接层；复杂度分散回多个调用方，说明现模块可能正在承担有效封装；复杂度只是迁到另一处，则尚未证明净收益。集中本身不构成改造理由，还须比较接口负担、重复知识、耦合和测试覆盖，并检查保留现状是否更好。
 
 ### 2. Present grounded candidates
 
@@ -52,7 +52,9 @@ For each candidate, cover the relevant evidence in the chosen format:
 - **Before / After diagram**: optional when it clarifies the actual boundary change
 - **Recommendation strength**: explain whether it is strong, worth exploring or speculative, and why; a badge is optional
 
-End the report with a **Top recommendation** section: which candidate you'd tackle first and why.
+End the report with a **Top recommendation** section: which supported candidate you'd tackle first and why.
+
+允许零候选、维持现状或证据不足。没有可靠候选时写明已核范围、观察和限制，不为推荐格式、数量或HTML槽位编造重构。只有真正影响判断的缺口才继续查证。
 
 Use existing domain terminology and accurate source identifiers; explain a differing contextual meaning only when it affects the candidate.
 

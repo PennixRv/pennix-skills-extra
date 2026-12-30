@@ -27,6 +27,8 @@ A shared language, reached for only when a workflow calls for it: never a checkl
 
 A workflow spec is ready when its essential choices, operators, interfaces, failure handling and acceptance signals support implementation. Record dynamic facts and reopening conditions; do not explore theoretical questions to prolong the interview. Implementation still follows the project's existing plan/approval path.
 
+涉及费用、期限或重复副作用时，规格须说明实际适用的资源边界、停止／暂停条件、失败责任人，以及中断后的事实核对和恢复方式。复用已有决定，不设通用轮数或虚构预算；关键边界尚未明确则只将相关部分标为未决，不把“未规定总轮数”解释成可无限重试。规格完成不启动循环、定时任务或自动恢复。
+
 ## The workspace
 
 - Confirm the specification's actual document location and reuse relevant existing task or process records.

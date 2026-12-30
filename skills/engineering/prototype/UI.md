@@ -37,6 +37,8 @@ In both sub-shapes the floating bottom bar is identical.
 
 Default to **3 variants**. More than 5 stops being radically different and starts being noise, so cap there.
 
+变体数量限制不是改稿轮次或交付停止点。复用已约定的范围、时间和评审边界；到边界时交付现有变体、推荐及未决问题，即使用户尚未选定胜者也不无限改稿。扩大范围或继续额外轮次按实际授权处理。
+
 Write down the plan in one line, in the prototype's location or a top-of-file comment:
 
 > "Three variants of the settings page, switchable via `?variant=`, on the existing `/settings` route."
@@ -97,11 +99,15 @@ Put the switcher in a single shared component so both sub-shapes can reuse it. L
 
 ### 5. Hand it over
 
+先核普通访问不进入原型、明确预览可切换、生产构建不暴露原型，再检查实际页面和关键交互。只运行当前环境可行且已授权的检查；可打开的URL不证明这些条件。缺浏览器或构建条件时保留产物，说明未验证项的影响和恢复条件，不自动安装或部署。
+
 Surface the URL (and the `?variant=` keys). The user will flip through whenever they get to it. The interesting feedback is usually **"I want the header from B with the sidebar from C"**, which is the actual design they want.
 
 ### 6. Capture the answer and clean up
 
 Once a variant has won, record which variant and why as [SKILL.md](SKILL.md) describes. Further implementation and retention follow the actual task's authorization. Where incorporation is approved:
+
+如果约定评审已结束但尚未选定，先记录当前建议与分歧并交付，不将选出胜者作为停止工作的唯一条件。
 
 - **Sub-shape A**: fold the winner into the existing page; drop the losing variants and the switcher from main.
 - **Sub-shape B**: promote the winning variant to a real route; drop the throwaway route and the switcher from main.

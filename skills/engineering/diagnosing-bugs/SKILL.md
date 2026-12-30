@@ -121,6 +121,8 @@ Tool preference:
 
 ## Phase 5: Fix + regression test
 
+若当前请求仅诊断或审查，在原因、证据、限制及修复建议足以回答后交付，不执行本阶段的测试写入、修复或提交；只完成诊断范围内的检查及临时探针收尾。已有明确修复授权则继续本阶段及回归验证，不为方法名称重复索权。
+
 Write the regression test **before the fix**, but only if there is a **correct seam** for it.
 
 A correct seam is one where the test exercises the **real bug pattern** as it occurs at the call site. If the only available seam is too shallow (single-caller test when the bug needs multiple callers, unit test that can't replicate the chain that triggered the bug), a regression test there gives false confidence.
@@ -140,7 +142,7 @@ If a correct seam exists:
 Required before declaring done:
 
 - [ ] Original symptom is rechecked with the available feedback signal; missing reproduction or environmental limits remain explicit
-- [ ] Regression test passes (or absence of seam is documented)
+- [ ] For an authorized fix, the regression test passes (or absence of seam is documented); diagnosis-only delivery records the proposed check without claiming it ran
 - [ ] All `[DEBUG-...]` instrumentation removed (`grep` the prefix)
 - [ ] Temporary artifacts retained or cleaned up according to their established ownership and the task's authorization
-- [ ] The hypothesis that turned out correct is stated in the commit / PR message, so the next debugger learns
+- [ ] The supported cause and its evidence are in the requested diagnosis artifact; a commit / PR message carries them only when that action is authorized

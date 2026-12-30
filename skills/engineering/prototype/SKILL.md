@@ -13,6 +13,8 @@ A prototype is **throwaway code that answers a question**. The question decides 
 
 上述入口不可用时，沿现有项目规则，由主 Agent 通过宿主原生交互解决重要选择，节点只回报主 Agent。优先复用已有技术栈；无浏览器时可先验证状态或逻辑并交付可打开的产物，明确视觉与交互未验证，不用源码通过代替界面验收，也不自动安装浏览器或框架。
 
+预览可打开不证明隔离有效、构建成功或问题已回答。交付前完成当前环境可行且已获准的关键转换／交互、普通入口和必要构建检查；涉及真实数据、外部动作或持久化时先满足其授权与隔离条件。不能运行的检查写明它限制的结论、负责方及恢复条件，不以“原型”跳过可完成的检查。
+
 ## Pick a branch
 
 Identify which question is being answered, using the user's prompt, the surrounding code, or by asking if the user is around:

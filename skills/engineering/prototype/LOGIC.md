@@ -51,6 +51,8 @@ Keep it beautiful but restrained: clean typography, generous spacing, one accent
 
 ### 4. Hand it over
 
+交付前实际执行所选场景，核对状态、非法转换及重置结果。页面可打开不替代逻辑检查；无浏览器时完成可运行的纯逻辑检查，并将视觉／点击验证准确列为受限。
+
 Provide the local artifact path so the user can explore it. Sending it to others or opening applications follows explicit user instructions. Feedback such as "that shouldn't be possible" exposes assumptions; update scenarios within the authorized scope.
 
 ### 5. Capture the answer and the prototype
