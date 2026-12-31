@@ -9,7 +9,7 @@ This is **explore** within the requested writing topic: collect possible materia
 
 中文素材按 `$pennix-chinese-tech-writing` 撰写；Codex 的语义编辑走原生 `apply_patch`，其他宿主使用其声明的原生语义编辑工具，复读目标文件并保留用户改动。保留引用来源、事实/候选/个人判断与不确定性；素材不是已验证的任务事实，不自动晋升为知识或项目规则。普通技术改写不需要素材探索阶段。
 
-先遵守分配角色：Trellis 团队协作（Trellis Teamwork）的团队成员（Trellis teammate）仅在指定只读包和报告位置收集材料；Paseo 并行协作（Paseo-based-parallelism）的委派 Agent（Paseo delegated-agent）可在已授权实施包内写作。两者都不直接询问用户；缺少材料、保存位置或范围外选择返回主 Agent 的既有报告入口，不创建问答通道。下文面向用户的访谈和路径询问仅适用于主 Agent。
+先遵守分配角色：Trellis 小队（Trellis Teamwork）的 Trellis 队员（Trellis teammate）仅在指定只读包和报告位置收集材料；Paseo 协作（Paseo Collaboration）的 Paseo 协作者（Paseo Collaborator）可在已授权实施包内写作。两者都不直接询问用户；缺少材料、保存位置或范围外选择返回主 Agent 的既有报告入口，不创建问答通道。下文面向用户的访谈和路径询问仅适用于主 Agent。
 
 相关 Skill 不可用时，按现有项目规则，直接在当前交付位置保真整理已有素材；重要选择由主 Agent 使用宿主原生交互处理。编辑工具不可用时，先通过当前回复或节点指定报告交付候选文字，并说明尚未保存；持久写入仍为必需时只暂停该动作并回报主 Agent，不改用 shell 覆盖文件或安装组件。
 

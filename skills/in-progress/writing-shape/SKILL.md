@@ -11,7 +11,7 @@ Then produce the requested draft in the reply, or a separate article document wh
 
 中文内容遵守 `$pennix-chinese-tech-writing`；PRD、API、操作文档等保留其原生结构，不因本方法而强制逐段访谈。明确素材和成文目标；Codex 语义编辑用原生 `apply_patch`，其他宿主使用其声明的原生语义编辑工具，复读目标并保留用户修改。需要用户决定的内容取舍使用既有 `$pennix-decision-grill`；不发布或自动保存知识。
 
-先遵守分配角色：Trellis 团队协作（Trellis Teamwork）的团队成员（Trellis teammate）仅交付指定只读成果；Paseo 并行协作（Paseo-based-parallelism）的委派 Agent（Paseo delegated-agent）可修改已授权实施包内的文档。两者都不直接询问用户；缺少素材、目标路径或范围外选择返回主 Agent 的既有报告入口，不重启方案访谈。下文面向用户的取舍和路径询问仅适用于主 Agent。
+先遵守分配角色：Trellis 小队（Trellis Teamwork）的 Trellis 队员（Trellis teammate）仅交付指定只读成果；Paseo 协作（Paseo Collaboration）的 Paseo 协作者（Paseo Collaborator）可修改已授权实施包内的文档。两者都不直接询问用户；缺少素材、目标路径或范围外选择返回主 Agent 的既有报告入口，不重开已定的目标、决策或方案。下文面向用户的取舍和路径询问仅适用于主 Agent。
 
 相关 Skill 不可用时，按现有项目规则，用当前素材形成保留事实与条件的草稿；重要选择由主 Agent 使用宿主原生交互处理。编辑工具不可用时，先通过当前回复或节点指定报告交付草稿，并说明尚未保存；必需的持久写入回报主 Agent，不改用 shell 覆盖文件、改动原材料或安装组件。
 
